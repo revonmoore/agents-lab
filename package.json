@@ -1,0 +1,19 @@
+{
+  "name": "agents-lab",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "examples:101-recipe-agent": "npm config set node-options=--enable-source-maps && node --import tsx examples/101-recipe-agent.ts",
+    "task4": "npm run examples:101-recipe-agent",
+    "task5": "node index2.js"
+  },
+  "dependencies": {
+    "@openai/agents": "^0.3.4",
+    "openai": "^6.10.0",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
